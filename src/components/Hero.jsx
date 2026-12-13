@@ -11,7 +11,7 @@ const DESCRIPTION =
 const PHOTO = '/ma-photo.png'
 
 // Nom EXACT de ton CV, placé dans le dossier public
-const CV = '/CV.pdf'
+const CV = '/CV_Karamoko_Doumbia.pdf'
 // ==============================
 
 export default function Hero() {
